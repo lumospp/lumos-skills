@@ -16,6 +16,33 @@
 
 我不想把这里做成 Prompt 收藏夹。更希望它像一个不断生长的开源工具箱：**自己先用，确认有价值，再整理成别人也能安装的 Skill。**
 
+## 仓库职责
+
+本仓库只负责 **已经从真实项目或真实工作流中抽象出来、具有跨项目复用价值的 Agent Skill**。
+
+它不是：
+
+- `jarvis-rover` 的机器人业务代码仓；
+- `jarvis-research` 的研究草稿仓；
+- `cognitive-exosuit` 的完整理论仓；
+- `lumos-personal-lab` 的产品实验仓；
+- Prompt / 灵感收藏夹。
+
+能力流入本仓的默认路径：
+
+```text
+真实问题
+→ 在具体项目中实现 / 使用
+→ 观察失败
+→ 修正并重复验证
+→ 确认跨项目可复用
+→ 再抽象为 lumos-skills
+```
+
+例如，未来 `jarvis-rover` 中如果形成稳定的 ROS 诊断、机器人架构分析或 Incident Analysis 工作流，先在 Rover 场景中证明有效，再考虑发布为通用 Skill；不要为了“以后可能有用”提前创建。
+
+跨仓库总边界见 [`jarvis-research/docs/repository-map.md`](https://github.com/lumospp/jarvis-research/blob/main/docs/repository-map.md)。
+
 ---
 
 ## Skills
