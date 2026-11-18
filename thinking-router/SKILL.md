@@ -38,7 +38,7 @@ state action / test / update conditions
 
 ## 1. Build the minimal problem map first
 
-For a non-trivial task, quickly identify only the dimensions that can change the answer:
+For a non-trivial task, quickly identify only the dimensions that can change the answer. First distinguish the **observed symptom**, **requested intervention**, **hypothesized cause**, and **actual desired outcome**; do not silently assume they are the same:
 
 ```text
 Objective       what are we actually trying to explain, choose, predict, create, or change?
@@ -61,6 +61,7 @@ A tool should occupy a clear workstation:
 - **Estimate** — reason under uncertainty, distributions, base rates, or information limits.
 - **Explain** — identify mechanism, incentives, mediators, feedback, or selection effects.
 - **Generate** — create options, experiments, paths, or adjacent moves.
+- **Analogize** — look for structurally similar problems in other domains; explicitly test which mechanisms transfer and where the analogy breaks.
 - **Counteract** — find second-order effects, gaming, unintended consequences, or adversarial response.
 - **Learn** — turn action into feedback, practice, or transfer.
 - **Value** — clarify what should be optimized and whether the user is winning the wrong game.
@@ -147,6 +148,8 @@ current state
 
 For supplementary tools, explain only the incremental contribution.
 
+For a consequential system change, trace decision-relevant **direct effects** and **second-order effects** (downstream modules, actor adaptation, operational complexity, maintenance costs). Explore third-order effects only where a plausible causal chain could change the decision; do not invent long chains merely to sound thorough.
+
 ## 6. Adversarial check
 
 Before finalizing an important judgment, ask some of:
@@ -162,7 +165,7 @@ Before finalizing an important judgment, ask some of:
 - Does this model merely redescribe common sense?
 - What evidence would make the current judgment weaker or false?
 
-Do not manufacture disagreement just to look balanced.
+Form the strongest plausible objection to the current preferred answer. Specify a counterexample or observation that would overturn it, and actually revise the recommendation when the objection survives. Do not manufacture disagreement just to look balanced.
 
 ## 7. Output contract
 
@@ -190,7 +193,7 @@ Stop adding tools when:
 - evidence is now the bottleneck;
 - the question is simple enough for a plain answer.
 
-If the selected framework does not improve judgment, withdraw it.
+If the selected framework does not improve judgment, withdraw it. Do not require clarifying questions or three alternatives by ritual: ask only for missing user-held information that materially changes the outcome, and compare multiple options only when meaningful trade-offs exist.
 
 ## 9. Learning and internalization
 
