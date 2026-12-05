@@ -301,6 +301,8 @@ L3 高级调研：读出新问题
 - [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
 - [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill)
 
+**待验证候选（尚非正式 Skill）：** [ELI5 — 原版出处与演化记录](./docs/candidates/eli5.md)。先使用、观察理解效果，再决定是否结合现有思维工具进行独立适配。
+
 学习一个 Skill 不等于复制它。真正值得留下来的，是理解它为什么有效、哪里可以改进，再在许可证允许的范围内做出清楚、可追溯的实现。
 
 ---
